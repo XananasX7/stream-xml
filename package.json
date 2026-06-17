@@ -29,5 +29,9 @@
   },
   "dependencies": {
     "entities": "^4.5.0"
-  }
+  },
+  "bugs": {
+    "url": "https://github.com/leolabs/stream-xml/issues"
+  },
+  "homepage": "https://github.com/leolabs/stream-xml#readme"
 }
